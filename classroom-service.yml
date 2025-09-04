@@ -1,0 +1,5 @@
+spring:
+    datasource:
+      url: jdbc:postgresql://localhost:5432/classroom
+      username: postgres
+      password: keat6951
